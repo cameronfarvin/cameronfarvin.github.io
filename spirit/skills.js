@@ -38,7 +38,7 @@ window.SKILLS = [
  {id:'stay',name:'Stay',cue:'STAY',b:'base',d:2,start:2,pri:3,tesla:1,steps:[
   'Two seconds, return, pay, release. Always return to him to release.',
   'Build to 60 seconds with you in the same room.',
-  'Turn your back, then step out of sight for 1 second, 3, 10. Watch him on your phone camera and return before he breaks.',
+  'Turn your back, then step out of sight for 1 second, 3, 10. Watch him on your phone camera and return before he breaks. If he breaks, no scolding: put him back and ask for half as long.',
   'Long-line stays outside: 30 feet, 60 seconds, people passing.',
   'Three minutes out of sight, and he waits for the release word every time.']},
  {id:'still',name:'With me, standing still',cue:'WITH ME',b:'base',d:2,start:2,pri:3,tesla:1,steps:[
